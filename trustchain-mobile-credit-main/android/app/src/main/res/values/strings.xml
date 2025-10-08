@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">TrustLite</string>
+    <string name="title_activity_main">TrustLite</string>
+    <string name="package_name">com.example.trustlite</string>
+    <string name="custom_url_scheme">com.example.trustlite</string>
+</resources>
